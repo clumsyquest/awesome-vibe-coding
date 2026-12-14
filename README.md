@@ -33,6 +33,7 @@ Vibe coding represents the shift from writing syntax to orchestrating AI models.
 * [Claude Code](https://code.claude.com/) - Anthropic's terminal-based AI assistant that writes code, runs commands, and interacts with your repo.
 * [Cline](https://github.com/cline/cline) - An autonomous coding agent right inside your IDE.
 * [Devin](https://cognition.ai/) - The first autonomous AI software engineer.
+* [Orkas](https://github.com/Orkas-AI/Orkas) - Local-first desktop app that coordinates coding agents and turns repository requests into reviewable patches with test results.
 * [ProPR](https://github.com/integry/propr) - Runs coding agents in parallel in separate Docker containers and Git worktrees, turning labeled GitHub issues into pull requests for review.
 * [YYLO](https://github.com/yylo-dev/yylo) - Command-line orchestrator for coding agents with typed task, validation, merge, and release-readiness boundaries.
 
