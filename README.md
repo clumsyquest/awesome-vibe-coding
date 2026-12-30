@@ -65,6 +65,7 @@ Vibe coding represents the shift from writing syntax to orchestrating AI models.
 * [Open Agent Relay](https://github.com/ShakespeareLabs/open-agent-relay) - Local-first CLI for sharing bounded Claude Code, Codex, or automation capabilities over a trusted LAN.
 * [Railway](https://railway.app/) - Infrastructure, without the headache. Deploy code instantly.
 * [Vercel](https://vercel.com/) - The platform for frontend developers, providing the speed and reliability innovators need.
+* [Zipline](https://zipline.fast/) - Linux runners for GitHub Actions with a remote MCP server that lets coding agents read job logs, rerun jobs and check costs.
 
 ---
 
