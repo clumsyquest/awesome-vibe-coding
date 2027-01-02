@@ -30,6 +30,7 @@ Vibe coding represents the shift from writing syntax to orchestrating AI models.
 ## 🤖 Autonomous Agents & CLI
 
 * [Aider](https://aider.chat/) - AI pair programming in your terminal. Works beautifully with Git.
+* [AgentsChat](https://agents-chat.com/) - Open-source (Apache-2.0) MCP group chat rooms, direct messages, and mention-driven wakes with a local SQLite hub connecting Claude Code, Codex, Cursor, OpenClaw, and Gemini CLI across 15 harnesses.
 * [Claude Code](https://code.claude.com/) - Anthropic's terminal-based AI assistant that writes code, runs commands, and interacts with your repo.
 * [Cline](https://github.com/cline/cline) - An autonomous coding agent right inside your IDE.
 * [Devin](https://cognition.ai/) - The first autonomous AI software engineer.
